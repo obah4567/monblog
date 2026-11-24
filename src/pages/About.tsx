@@ -9,7 +9,7 @@ export function About() {
     >
       <div style={{ maxWidth: 'var(--max-content)' }}>
         <span className="eyebrow">À propos</span>
-        <h1
+        {/* <h1
           style={{
             fontFamily: 'var(--font-serif)',
             fontSize: 'clamp(2rem, 4.5vw, 3rem)',
@@ -21,14 +21,21 @@ export function About() {
         >
           [VOTRE ACCROCHE —<br />
           une ligne, honnête, précise.]
-        </h1>
+        </h1> */}
 
         <div className="prose">
-          <h2>Ce sur quoi je travaille</h2>
+
+          < h2>Qui suis-je :</h2>
 
           <p>
+          Je m'appelle Ousmane B., diplômé de l'Université de Bordeaux - Collège sciences et technologies 
+          en Licence et Master 2 Réseaux et Communications Internet (RCI), je vais vous parler de ceux quoi je travaille ou encore de mes passions.
+          </p>
+
+          <h2>Ce sur quoi je travaille</h2>
+          <p>
             En tant que chef de projet et développeur logiciel, je travaille sur des projets full-stack
-            utilisant React, AngularJs et C# .Net 8, ou encore de l'IA générative. Je suis aussi
+            utilisant React, AngularJs et C# .Net 8, et de l'IA générative. Je suis aussi
             impliqué dans des initiatives d'architecture logicielle et de modernisation de codebases
             existantes. Les méthodologies Agile et Scrum sont au cœur de mon approche.
           </p>
@@ -37,18 +44,39 @@ export function About() {
 
           <p>
             En ce moment, je me concentre sur l'approfondissement de ma compréhension de l'architecture
-            logicielle et les patterns avancés. Je suis aussi curieux par rapport à l'IA générative et
+            logicielle, les patterns avancés, ou encore l'audit des SI. Je suis aussi curieux par rapport à l'IA générative et
             comment l'intégrer efficacement dans les workflows de développement.
           </p>
 
           <h2>En dehors du travail</h2>
 
           <p>
-            Passionné par le sport, je pratique le running régulièrement (4 fois par semaine) et j'ai
-            participé deux fois au semi-marathon de Bordeaux. Je découvre aussi la natation, mais un
-            peu loin du niveau de Léon Marchand 😄. Et pour finir j'adore les voyages et les nouvelles
-            découvertes — j'ai parcouru l'Europe et découvert l'est américain.
+            Passionné par le sport, je pratique le running régulièrement
+            (4 fois par semaine) et j'ai participé deux fois au semi-marathon
+            de Bordeaux.
+
+            Je découvre aussi la natation, mais je suis encore loin du niveau
+            de Léon Marchand 😄.
+
           </p>
+          <div class="passions-gifs">
+            <div class="gif-card">
+              <div class="tenor-gif-embed"
+                  data-postid="1549791214872519544"
+                  data-share-method="host"
+                  data-aspect-ratio="1.77"
+                  data-width="100%">
+              </div>
+              <p>Objectif : atteindre le niveau de Léon Marchand ! 🏊</p>
+              <br></br>
+            </div>
+
+          </div>
+
+          <script async src="https://tenor.com/embed.js"></script>
+
+          Et pour finir, j'adore les voyages et les nouvelles découvertes :
+            j'ai parcouru l'Europe et découvert l'est américain.
 
           <h2>Écriture</h2>
 
@@ -68,6 +96,8 @@ export function About() {
               GitHub
             </a>.
           </p>
+
+          
         </div>
       </div>
     </div>
