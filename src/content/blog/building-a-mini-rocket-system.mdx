@@ -1,0 +1,163 @@
+---
+title: "Concevoir et lancer une mini-fusée : une aventure étudiante en 2021"
+date: "2024-11-05"
+description: "Retour sur un projet étudiant à l'Université de Bordeaux : conception mécanique, fabrication, électronique embarquée et lancement d'une mini-fusée à Tarbes."
+tags: ["aérospatial", "projet étudiant", "électronique", "Raspberry Pi", "CAO", "fabrication"]
+category: "Ingénierie"
+draft: false
+---
+
+## 01. De l'idée à la conception technique
+
+En 2021, avec quelques étudiants de l'Université de Bordeaux, nous avons participé à une **compétition nationale de conception de mini-fusées étudiantes**, organisée dans le cadre des activités du CNES et de Planète Sciences.
+
+L'objectif était de réunir des étudiants de différentes disciplines afin d'imaginer et de concevoir un projet de A à Z, tout en découvrant de nouveaux outils et domaines techniques, parfois éloignés de notre parcours universitaire.
+
+Notre ambition ne se limitait pas à construire une fusée capable de décoller. Nous voulions également embarquer un système électronique permettant de **récupérer et d'analyser des informations sur son comportement pendant le vol**.
+
+L'objectif était de concevoir une fusée d'environ **2 kg et 1 mètre**, capable d'embarquer un système électronique et plusieurs instruments de mesure.
+
+Pour commencer, nous avons identifié plusieurs axes de travail :
+
+- **Conception mécanique :** concevoir une structure suffisamment robuste pour supporter les contraintes du lancement.
+- **Étude physique :** étudier la trajectoire et les paramètres physiques du vol.
+- **Électronique embarquée :** développer un système électronique autonome.
+- **Télémétrie :** mettre en place un système permettant de récupérer les données de vol.
+- **Expérimentation :** intégrer des instruments de mesure et un système de prise d'images.
+
+La première étape a consisté à travailler sur les calculs de trajectoire. Il fallait comprendre les différentes phases du vol, anticiper le comportement de la fusée et prendre en compte les contraintes physiques liées à son déplacement.
+
+Cette réflexion nous a ensuite permis de passer à la **modélisation 3D** et de commencer à imaginer concrètement l'architecture de notre fusée.
+
+![Modélisation 3D de la mini-fusée](./images/mini-fusee/modelisation-3d.png)
+
+## 02. La conception mécanique et la fabrication
+
+La conception mécanique devait respecter plusieurs contraintes : le poids total, les dimensions de la fusée, la taille des ailerons ainsi que les limites imposées par le cahier des charges.
+
+Une fois les premières études réalisées, nous avons commencé à travailler sur la partie mécanique.
+
+Nous avons utilisé des outils de **conception assistée par ordinateur (CAO)** pour modéliser les différentes pièces et réfléchir à leur assemblage.
+
+Chaque élément devait trouver sa place dans un espace relativement contraint, tout en respectant les dimensions imposées par le cahier des charges.
+
+L'intégration de l'électronique représentait également un enjeu important. Il fallait prévoir suffisamment d'espace pour accueillir les composants embarqués, les capteurs et les différents systèmes d'alimentation, sans déséquilibrer l'ensemble.
+
+Pour passer de la modélisation à la fabrication, nous avons notamment utilisé les équipements disponibles à l'IUT de Bordeaux.
+
+La **découpe laser** nous a permis de fabriquer avec précision certaines pièces de la structure. C'était assez intéressant de voir progressivement apparaître des éléments physiques à partir de nos modèles numériques.
+
+Nous avons ensuite procédé aux différentes étapes d'assemblage et d'intégration.
+
+Comme souvent dans ce type de projet, tout ne se passe pas exactement comme prévu sur ordinateur. Il a fallu ajuster certaines pièces, vérifier les dimensions et réfléchir aux contraintes de montage.
+
+C'est aussi ce qui rendait le projet intéressant : nous étions confrontés à des problématiques concrètes de fabrication et de prototypage, bien différentes d'un simple exercice théorique.
+
+![Étapes de fabrication de la mini-fusée](./images/mini-fusee/fabrication.png)
+
+## 03. Le système électronique et expérimental embarqué
+
+L'un des aspects les plus intéressants du projet était sans doute la partie électronique.
+
+Nous ne voulions pas uniquement envoyer une fusée en l'air. Nous voulions également comprendre ce qui se passait pendant son vol et être capables d'en exploiter les données.
+
+Pour cela, nous avons travaillé sur un système embarqué reposant notamment sur un **Raspberry Pi**, avec une programmation dédiée à la gestion des différents éléments électroniques.
+
+L'idée était de disposer d'un système d'acquisition de données capable de fonctionner de manière autonome pendant le lancement.
+
+Plusieurs paramètres nous intéressaient particulièrement :
+
+- **Pression et température :** suivre les conditions environnementales pendant le vol.
+- **Gyroscope :** observer les mouvements et l'orientation de la fusée.
+- **Accéléromètre :** mesurer les accélérations pendant les différentes phases du vol.
+- **Décélération :** observer le comportement de la fusée pendant sa phase de descente.
+- **Récupération d'images :** obtenir un retour visuel sur le déroulement de l'expérience.
+
+La télémétrie représentait également un aspect important du projet. Elle devait nous permettre de récupérer des informations sur le comportement de la fusée et de suivre son évolution.
+
+Toute cette partie demandait un travail spécifique de programmation et d'intégration. Il fallait faire communiquer les différents composants, organiser la récupération des informations et s'assurer que le système puisse fonctionner dans les conditions particulières d'un vol.
+
+Au-delà de l'aspect électronique, nous avons également dû réfléchir à la manière dont les données seraient exploitées après le lancement.
+
+L'objectif était de pouvoir **confronter nos calculs théoriques aux observations réalisées pendant l'expérience**.
+
+![Système électronique embarqué avec Raspberry Pi](./images/mini-fusee/electronique.png)
+
+## 04. Une expérience à plusieurs dimensions
+
+L'idée était de profiter du lancement pour collecter des informations qui auraient été difficiles à obtenir dans un environnement classique.
+
+Le vol constituait finalement un **terrain d'expérimentation grandeur nature**.
+
+Les données récupérées devaient notamment nous permettre de mieux comprendre la trajectoire réelle de la fusée, d'observer son comportement pendant les différentes phases du vol, notamment au décollage, et de comparer les résultats obtenus avec nos simulations initiales.
+
+La récupération des images apportait également une dimension supplémentaire à l'expérience, en permettant de disposer d'un retour visuel sur le déroulement du vol.
+
+C'était une manière assez concrète de faire le lien entre plusieurs disciplines :
+
+- **Mécanique**
+- **Électronique**
+- **Informatique**
+- **Physique**
+- **Traitement de données**
+
+Ce projet nous a ainsi permis de mettre en pratique des connaissances issues de domaines différents, tout en découvrant les difficultés liées à leur intégration dans un même système.
+
+![Préparation et intégration des systèmes embarqués](./images/mini-fusee/integration.png)
+
+## 05. Direction l'aérodrome de Tarbes-Laloubère : le lancement !
+
+Après plusieurs mois de travail et de préparation, le projet a finalement pris une nouvelle dimension : **direction Tarbes**, pour rejoindre le site de lancement situé sur une base militaire.
+
+Le lancement s'inscrivait dans le cadre d'un événement encadré par l'Armée de l'Air et le CNES.
+
+L'objectif était de permettre aux différentes équipes étudiantes de procéder aux lancements dans un environnement sécurisé, tout en respectant les contraintes liées à la sécurité aérienne.
+
+Nous avons ainsi rejoint d'autres étudiants venus de plusieurs universités à travers la France, avec un objectif commun : faire décoller le fruit de plusieurs mois de travail et mettre à l'épreuve nos réalisations dans des conditions réelles.
+
+Ce moment représentait l'aboutissement de notre travail : passer de l'idée initiale à un véritable lancement.
+
+Après des mois de conception, de fabrication, de programmation et de tests, nous pouvions enfin voir notre réalisation prendre son envol.
+
+![La mini-fusée sur le site de lancement à Tarbes](./images/mini-fusee/lancement.png)
+
+## 06. Ce que je retiens de cette expérience
+
+Avec le recul, ce projet reste une expérience particulièrement marquante de mes années étudiantes.
+
+Il nous a permis de découvrir toutes les étapes d'un projet technique, depuis les premières réflexions jusqu'à la réalisation concrète.
+
+Nous avons dû apprendre à travailler ensemble, à répartir les tâches, à faire des choix techniques et surtout à trouver des solutions lorsque les choses ne se déroulaient pas comme prévu.
+
+C'était aussi l'occasion de sortir du cadre universitaire traditionnel et de découvrir ce que signifie réellement mener un projet de bout en bout.
+
+Entre la modélisation 3D, la fabrication, la découpe laser, l'électronique embarquée et la programmation, nous avons touché à des domaines très variés.
+
+Mais ce que je retiens surtout, c'est cette satisfaction de voir une idée qui avait commencé autour d'une table entre copains se transformer progressivement en un véritable projet technique, jusqu'à arriver sur un site de lancement à Tarbes.
+
+Une belle aventure humaine et technique, qui m'aura permis de découvrir concrètement le monde des projets spatiaux et de comprendre tout le travail qui se cache derrière le lancement d'une simple mini-fusée.
+
+![L'équipe du projet mini-fusée](./images/mini-fusee/equipe.png)
+
+## 07. Conclusion et bilan technique
+
+Le projet a représenté une **réussite technique et pédagogique** pour notre équipe.
+
+La fusée a atteint une altitude d'environ **310 mètres** et le système d'ouverture de la coiffe a parfaitement fonctionné.
+
+Cependant, quelques défauts ont été constatés pendant l'expérience :
+
+- **Parachute :** le système de déploiement ne s'est pas déroulé comme prévu.
+- **Trappe de la coiffe :** les inserts en PLA se sont fragilisés lors de l'impact.
+- **Mesures d'accélération :** les résultats ont été perturbés par une calibration insuffisante.
+
+Ces résultats nous ont permis d'identifier plusieurs points d'amélioration et de mieux comprendre les difficultés rencontrées lors de la mise en œuvre d'un système embarqué dans des conditions réelles.
+
+Au-delà des résultats techniques, ce projet a surtout permis à l'équipe de :
+
+- **Développer des compétences techniques :** impression 3D, découpe laser, prototypage électronique et programmation.
+- **Apprendre à respecter un cahier des charges :** travailler avec des contraintes de poids, de dimensions et de fonctionnement.
+- **Améliorer notre gestion de projet :** répartir les tâches, communiquer et avancer collectivement.
+- **Concrétiser nos connaissances :** passer de la théorie à la fabrication et à l'expérimentation.
+
+Cette expérience reste avant tout un excellent souvenir et une belle occasion d'avoir participé à un projet concret, multidisciplinaire et ambitieux.

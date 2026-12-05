@@ -10,6 +10,11 @@ const mdxModules: Record<string, ReturnType<typeof lazy>> = {
       default: m.default,
     }))
   ),
+  'building-a-mini-rocket-system': lazy(() =>
+    import('@/content/blog/building-a-mini-rocket-system.mdx').then((m) => ({
+      default: m.default,
+    }))
+  ),
   'typescript-performance-patterns': lazy(() =>
     import('@/content/blog/typescript-performance-patterns.mdx').then((m) => ({
       default: m.default,

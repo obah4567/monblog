@@ -3,14 +3,14 @@ import type { BlogPost } from '@/types'
 export const blogPosts: BlogPost[] = [
   {
     slug: 'building-a-mini-rocket-system',
-    title: 'Concours de conception de mini fusée universitaire ',
-    date: '2024-11-05',
+    title: 'Conception et lancement d\'une mini-fusée : une aventure étudiante en 2021',
+    date: '2022-06-05',
     description:
-      'Dans le cadre d`un concours universitaire de conception de mini fusée organiser par le CNES, nous avons dévellopé avec (notre) fusée au Fablab de l`UIT de Gradignan',
-    tags: ['3D', 'Raspberry pi', 'css', 'architecture'],
+      'Retour sur un projet étudiant à l\'Université de Bordeaux : conception mécanique, fabrication, électronique embarquée et lancement d\'une mini-fusée à Tarbes',
+    tags: ['3D', 'Raspberry pi', 'électronique', 'fabrication', 'laser'],
     category: 'Ingénierie',
     draft: false,
-    readingTime: '7 min de lecture',
+    readingTime: '11 min de lecture',
   },
   {
     slug: 'building-a-design-system',
