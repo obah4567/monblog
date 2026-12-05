@@ -59,20 +59,20 @@ export function About() {
             de Léon Marchand 😄.
 
           </p>
-          <div class="passions-gifs">
-            <div class="gif-card">
-              <div class="tenor-gif-embed"
+            <div className="passions-gifs">
+              <div className="gif-card">
+                <div
+                  className="tenor-gif-embed"
                   data-postid="1549791214872519544"
                   data-share-method="host"
                   data-aspect-ratio="1.77"
-                  data-width="100%">
+                  data-width="100%"
+                ></div>
+
+                <p>Objectif : atteindre le niveau de Léon Marchand ! 🏊</p>
+                <br />
               </div>
-              <p>Objectif : atteindre le niveau de Léon Marchand ! 🏊</p>
-              <br></br>
             </div>
-
-          </div>
-
           <script async src="https://tenor.com/embed.js"></script>
 
           Et pour finir, j'adore les voyages et les nouvelles découvertes :
